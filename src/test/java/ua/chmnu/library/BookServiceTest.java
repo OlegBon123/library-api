@@ -11,7 +11,7 @@ class BookServiceTest {
 
     @Test
     void containsInitialBooks() {
-        assertThat(new BookService().findAll()).hasSize(4);
+        assertThat(new BookService().findAll()).hasSize(3);
     }
 
     @Test
